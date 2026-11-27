@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Findimar Ecosystem — ekosistem literasi keuangan, pemasaran, dan produk untuk UMKM."
+    />
+    <title>Findimar</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="siteHeader">
+      <button
+        class="icon-btn menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+        </svg>
+      </button>
+      <a class="site-title" href="index.html">Findimar</a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <ul>
+          <li>
+            <a href="index.html" class="active" aria-current="page"
+              >Halaman Muka</a
+            >
+          </li>
+          <li><a href="materi.html">Materi</a></li>
+          <li class="has-sub">
+            <a href="mitra-kami.html">Mitra Kami</a>
+            <button
+              class="sub-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-label="Buka submenu Mitra Kami"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"
+                />
+              </svg>
+            </button>
+            <ul class="submenu">
+              <li>
+                <a
+                  href="https://script.google.com/macros/s/AKfycbyPfCWJDahoLOETo251ewMEJlm4l6KaVNG0FuFkky9719ld-nc30vOVtxcUlzpS28v2ew/exec"
+                  >Desa Genjahan</a
+                >
+              </li>
+              <li>
+                <a href="sanggar-pantai-dalam.html">Sanggar Pantai Dalam</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="ruang-kolaborasi.html">Ruang Kolaborasi</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="icon-btn search-toggle"
+        type="button"
+        aria-label="Search this site"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+          />
+        </svg>
+      </button>
+
+      <div class="search-bar" role="search">
+        <button
+          class="icon-btn search-back"
+          type="button"
+          aria-label="Tutup pencarian"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+            />
+          </svg>
+        </button>
+        <input
+          type="search"
+          placeholder="Search this site"
+          aria-label="Search this site"
+        />
+        <button class="icon-btn search-clear" type="button" aria-label="Hapus">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="search-results" hidden></div>
+
+    <!-- Menu samping untuk layar kecil -->
+    <div class="drawer-backdrop"></div>
+    <aside class="drawer" aria-label="Navigasi">
+      <div class="drawer-head">
+        <button
+          class="icon-btn drawer-close"
+          type="button"
+          aria-label="Tutup menu"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"
+            />
+          </svg>
+        </button>
+      </div>
+      <ul>
+        <li>
+          <div class="row">
+            <a href="index.html" class="active" aria-current="page"
+              >Halaman Muka</a
+            >
+          </div>
+        </li>
+        <li>
+          <div class="row"><a href="materi.html">Materi</a></div>
+        </li>
+        <li class="has-sub-m">
+          <div class="row">
+            <a href="mitra-kami.html">Mitra Kami</a
+            ><button
+              class="icon-btn sub-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-label="Buka submenu Mitra Kami"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"
+                />
+              </svg>
+            </button>
+          </div>
+          <ul class="drawer-sub">
+            <li>
+              <a
+                href="https://script.google.com/macros/s/AKfycbyPfCWJDahoLOETo251ewMEJlm4l6KaVNG0FuFkky9719ld-nc30vOVtxcUlzpS28v2ew/exec"
+                >Desa Genjahan</a
+              >
+            </li>
+            <li>
+              <a href="sanggar-pantai-dalam.html">Sanggar Pantai Dalam</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <div class="row">
+            <a href="ruang-kolaborasi.html">Ruang Kolaborasi</a>
+          </div>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ================= KONTEN ================= -->
+    <main id="main">
+      <section class="hero hero--pengabdian">
+        <div class="hero-inner">
+          <h1 class="hero-title">FINDIMAR ECOSYSTEM</h1>
+        </div>
+      </section>
+      <div class="container">
+        <section class="mt-24">
+          <img
+            class="logo-main img-center"
+            src="assets/img/logo-findimar.jpg"
+            alt="Logo Findimar Ecosystem"
+            width="754"
+            height="267"
+          />
+        </section>
+
+        <section class="tb mt-56">
+          <p class="arial justify home-text">
+            Findimar Ecosystem adalah sebuah ekosistem yang bertujuan untuk
+            meningkatkan literasi dalam bidang finansial (keuangan), marketing
+            (pemasaran), dan produk. Ekosistem ini mengintegrasikan berbagai
+            sistem digital guna meningkatkan efisiensi serta efektifitas
+            entitias bisnis. Kami berkomitmen untuk menyediakan ekosistem
+            literasi keuangan dan pemasaran secara terintegrasi melalui web,
+            sosial media, dan aplikasi. Tim Findimar beranggotakan dengan bidang
+            keahlian:
+          </p>
+        </section>
+
+        <section class="team mt-56" aria-label="Tim Findimar">
+          <figure>
+            <img
+              src="assets/img/tim-1.jpg"
+              alt="Dr. Agatha Saputri M.Pd."
+              width="167"
+              height="167"
+            />
+            <figcaption>Dr. Agatha Saputri M.Pd. (Keuangan)</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/img/tim-2.jpg"
+              alt="Dr. R. Andro Zylio Nugraha S.Ak., M.Acc."
+              width="167"
+              height="167"
+            />
+            <figcaption>
+              Dr. R. Andro Zylio Nugraha S.Ak., M.Acc. (Keuangan UMKM)
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/img/tim-3.jpg"
+              alt="Caesar Rosyad Achmadi S.E., MBA."
+              width="167"
+              height="167"
+            />
+            <figcaption>
+              Caesar Rosyad Achmadi S.E., MBA. (Pemasaran)
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/img/tim-4.jpg"
+              alt="Muhammad Harfiansyah Makarim S.E., MBA."
+              width="167"
+              height="167"
+            />
+            <figcaption>
+              Muhammad Harfiansyah Makarim S.E., MBA. (Manajemen SDM)
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/img/tim-5.jpg"
+              alt="Arief Nurrahman S.Pd., M.Pd."
+              width="167"
+              height="167"
+            />
+            <figcaption>
+              Arief Nurrahman S.Pd., M.Pd. (Evaluasi Program)
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="tb" style="margin-top: 74px">
+          <p class="arial justify home-text">
+            Saat ini Findimar Ecosystem berfokus pada pemberdayaan UMKM di
+            Daerah Istimewa Yogyakarta. Selain menjadi Kota wisata, Daerah
+            Istimewa Yogyakarta mempunyai potensi yang besar dalam meningkatkan
+            perkembangan UMKM khususnya pada produk makanan tradisional. Kami
+            berharap akan menjadi ekosistem yang terus bertumbuh dan
+            berkontribusi pada perekonomian secara mikro dan makro.
+          </p>
+          <p class="arial justify home-text" style="margin-top: 34px">
+            Dari kami,
+          </p>
+          <p class="arial justify home-text" style="margin-top: 15px">
+            Salam Findimar Ecosystem!
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>Terimakasih, Sanggar Belajar Pantai Dalam Malaysia</p>
+      </div>
+    </footer>
+
+    <button class="icon-btn info-btn" type="button" aria-label="Site actions">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"
+        />
+      </svg>
+    </button>
+    <div class="info-menu" hidden>
+      <a href="https://sites.google.com/" target="_blank" rel="noopener"
+        >Google Sites</a
+      >
+      <a href="#" onclick="return false;">Report abuse</a>
+      <button class="page-details" type="button">Page details</button>
+    </div>
+
+    <script src="assets/js/search-index.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
